@@ -1,0 +1,13 @@
+Student Name: Nayrouz
+Grade: 6
+Subject: Arabic Language
+Academic Year: 2026
+
+INITIAL BASELINE:
+- Current Status: Starting 6th-grade Arabic curriculum.
+- Technical Goal: Learning to integrate "Read Aloud" logic (Achird/Algenib) into HTML projects.
+- Language Goal: Mastering 6th-grade grammar (Inna wa Akhwatuha, etc.) and improving Fusha fluency.
+
+LOG ENTRIES:
+[April 19, 2026]: Log initialized. No sessions recorded yet. 
+Pending: First evaluation of grammar and pronunciation.
